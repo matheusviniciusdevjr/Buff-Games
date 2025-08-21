@@ -1,0 +1,315 @@
+@import url('https://fonts.googleapis.com/css2?family=Bahianita&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap');
+
+
+
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+
+}
+
+html{
+    color:white;
+}
+
+
+
+
+
+header{
+    /*position: sticky;8*/
+    top: 0;
+    z-index: 1;
+}
+
+nav{
+    background-color: #1E201E;
+    margin:auto;
+    display: flex;
+   justify-content: space-between;
+}
+   
+.logonome{
+    font-family: "Bahianita", sans-serif;
+    font-weight: 400;
+    font-style: normal;
+    font-size: 9rem;
+    padding-top: 0.5rem;
+    padding-left: 2rem;
+ 
+
+}
+
+.logonavegador{
+   
+    display: flex;
+    justify-content: flex-start;
+   
+    
+}
+
+.menulista{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    
+    
+}
+
+.listamenu{
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    gap: 1.5rem;
+}
+
+.itemlista{
+    list-style: none;
+    padding-bottom: 0.8rem;
+    font-family: "Poppins", sans-serif;
+    font-weight: 800;
+    font-style: normal;
+    font-size: 1.3rem;
+    
+    
+    
+}
+
+
+#barrapesquisa{
+    width: 30rem;
+    height: 3rem;
+    background-color: #1d1616;
+    color: #FFEDFA;
+    border-radius: 3rem;
+    font-size: 1rem;
+    font-family: "Poppins", sans-serif;
+    font-weight: 800;
+    font-style: normal;
+    
+
+
+    
+}
+
+.linkpaginas{
+    text-decoration: none;
+    color: #FFEDFA;
+}
+
+
+
+.iconesmenu{
+    display: flex;
+    flex-direction: row;
+    padding-top: 2.2rem;
+    padding-right: 0.8rem;
+    
+    justify-content: flex-end;
+    align-items: flex-start;
+    
+}
+.iconesnavegador{
+    width: 5rem;
+    height: 5rem;
+}
+
+/*Aqui acaba o cabeçalho da landing page*/
+
+
+.conteudodestaque{
+    display: flex;
+    justify-content: center;
+    padding: 1rem;
+
+    font-family: "Poppins", sans-serif;
+    font-weight: 800;
+    font-style: normal;
+    font-size: 3rem;
+}
+
+#bg-video {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: cover; 
+    z-index: -1;
+    
+
+    backdrop-filter: blur(2px);
+    -webkit-backdrop-filter: blur(2px);
+    -moz-backdrop-filter:blur(2px);
+  
+}
+
+
+
+.card{
+    transition: 0.5s ease;
+    cursor: pointer;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    overflow: hidden;    
+}
+.card img video{
+   
+    border-radius: 10px;
+}
+
+.container-destaque-videos{
+    display: flex;
+    flex-direction: column;
+    
+    z-index: 1;
+    gap: 5px;
+    justify-content: center; 
+    align-items: center;   
+}
+
+.container-destaque-videos:hover > :not(:hover){
+    opacity: 0.3;
+}
+
+.card:hover{
+    transform: scale(1.1);
+}
+
+
+.titulojogosdestaque{
+    font-family: "Poppins", sans-serif;
+    font-weight: 800;
+    font-style: normal;
+    font-size: 2rem;
+
+}
+
+/* Conteudo principal*/
+
+.container-death-stranding{
+    display: flex;
+    flex-direction: row;
+    padding-top: 3rem;
+
+}
+
+
+p{
+    font-family: "Poppins", sans-serif;
+    font-weight: 600;
+    font-style: normal;
+    font-size: 20px;
+}
+
+
+.capa-jogos-principais{
+    width: 20rem;
+    height: 20rem;
+    padding-right: 3rem;
+    padding-left: 2rem;
+
+    border-radius: 4rem;
+  
+}
+
+
+
+.texto-death-stranding{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    
+
+}
+
+
+.titulo-death-stranding{
+    display: flex;
+    align-items: flex-start;
+    padding-bottom: 1rem;
+}
+
+
+
+h3{
+    font-family: "Poppins", sans-serif;
+    font-weight: 800;
+    font-style: normal;
+    font-size: 3rem;
+
+}
+
+
+.video-death-stranding{
+    padding-right: 2rem;
+
+}
+
+
+/* Aqui começa os conteudos estrturados */
+
+
+.container-baldur-gate{
+    display: flex;
+    flex-direction: row;
+    padding-top: 3rem;
+
+}
+
+.container-cyberpunk-2077{
+    display: flex;
+    flex-direction: row;
+    padding-top: 3rem;
+
+}
+
+.container-final-fantasyxvi{
+    display: flex;
+    flex-direction: row;
+    padding-top: 3rem;
+}
+
+.container-thelastofus{
+    display: flex;
+    flex-direction: row;
+    padding-top: 3rem;
+}
+
+.container-spiderman2{
+    display: flex;
+    flex-direction: row;
+    padding-top: 3rem;
+    padding-bottom: 1rem;
+}
+
+
+
+.rodape-geral{
+    background-color: #1E201E;
+    color: #FFEDFA;
+
+    font-family: "Poppins", sans-serif;
+    font-weight: 800;
+    font-style: normal;
+    font-size: 2rem;
+    
+    display: flex;
+
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+
+    
+    
+
+}
+
+
+
+   
